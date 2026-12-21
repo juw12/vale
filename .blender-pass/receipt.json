@@ -1,0 +1,29 @@
+{
+  "blender": "5.3.1",
+  "inputs": {
+    ".blender-pass/manifest.json": "6dbff8dde79b12525cc3c48a840454846a7665cf909dd59008bbd0876e6e6845",
+    "Assets/Vale/Prefabs/Collectibles/Lumen.fbx": "f13ef37ce35a04ad00e87451c2152399cf1b7d163bcc9d9dfc4c41b808c17784",
+    "Assets/Vale/Scripts/Editor/ForestPopulator.cs": "f7ce7bcab3b880126c41d063b1fec4b09ecbcd2c2134b550b05e1315ae9c2261",
+    "Assets/Vale/Scripts/Editor/ShardPlacer.cs": "606ea21c907c7d9ae2f3979d599ef1513833c9898e8a29fbe56169e167e190cf",
+    "art/scene-review/Lumen.blend": "40bce0055b69687f916c2f7e1a54f4716544e5750da1d62425a514ebb74d8d92",
+    "art/scene-review/Lumen.glb": "ccdc256f25a45bd927753a4f21d4963216ae7e843c4bfc8c40a49901a2e611ba"
+  },
+  "opened": {
+    "Assets/Vale/Prefabs/Collectibles/Lumen.fbx": {
+      "mesh_objects": 3,
+      "triangles": 686,
+      "vertices": 359
+    },
+    "art/scene-review/Lumen.blend": {
+      "mesh_objects": 3,
+      "triangles": 686,
+      "vertices": 359
+    },
+    "art/scene-review/Lumen.glb": {
+      "mesh_objects": 3,
+      "triangles": 686,
+      "vertices": 425
+    }
+  },
+  "schema": 1
+}
