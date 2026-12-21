@@ -1,0 +1,17 @@
+{
+  "imports": [],
+  "scenes": [
+    {
+      "products": [
+        "Assets/Vale/Prefabs/Collectibles/Lumen.fbx",
+        "art/scene-review/Lumen.glb"
+      ],
+      "source": "art/scene-review/Lumen.blend"
+    }
+  ],
+  "version": 1,
+  "watch": [
+    "Assets/Vale/Scripts/Editor/ForestPopulator.cs",
+    "Assets/Vale/Scripts/Editor/ShardPlacer.cs"
+  ]
+}
