@@ -44,8 +44,8 @@
 ## See it in action
 
 <p align="center">
-  <a href="https://juw12.github.io/vale/"><img src="preview/concept_art/01_vale_entrance.png" alt="VALE screenshot" width="820"></a><br>
-  <sub>Open the interactive demo at <a href="https://juw12.github.io/vale/">juw12.github.io/vale/</a></sub>
+  <a href="https://juw12.github.io/vale/"><img src="preview/concept_art/01_vale_entrance.png" alt="Concept art of the entrance to VALE: a glowing gate in a misty, overgrown fairy forest" width="820"></a><br>
+  <sub>Concept art. To see the web version itself, open <a href="https://juw12.github.io/vale/">juw12.github.io/vale/</a></sub>
 </p>
 <!-- HERO:END -->
 
